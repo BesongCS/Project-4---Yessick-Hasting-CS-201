@@ -44,4 +44,3 @@ From the project folder, the default files are `patients.csv` and `doctors.csv`.
 
 Use **Next tick** or **Space** to advance time. In Lookup, type a composite key such as `Zara Patel, 53, 1973-11-02` and press **Enter**. Press **Esc** to close the window.
 
-The class diagram is in `UML.svg`. If submitting via GitHub, tag the commit containing the final files `SUBMISSION-PROJECT-4`.
